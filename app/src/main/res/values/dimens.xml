@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="spacing_s">8dp</dimen>
+    <dimen name="spacing_m">16dp</dimen>
+    <dimen name="text_body">16sp</dimen>
+    <dimen name="text_title">22sp</dimen>
+    <dimen name="avatar_size">48dp</dimen>
+    <dimen name="avatar_big">120dp</dimen>
+    <dimen name="button_height">56dp</dimen>
+    <dimen name="corner">16dp</dimen>
+    <dimen name="padding_m">16dp</dimen>
+    <dimen name="padding_s">8dp</dimen>
+    <dimen name="padding_l">24dp</dimen>
+    <dimen name="avatar_size_large">120dp</dimen>
+</resources>

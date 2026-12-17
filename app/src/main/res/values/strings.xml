@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Телефонная книга</string>
+    <string name="search_hint">Поиск по имени или номеру</string>
+    <string name="add_contact">Добавить контакт</string>
+    <string name="name">Имя</string>
+    <string name="phone">Телефон</string>
+    <string name="email">Email</string>
+    <string name="save">Сохранить</string>
+    <string name="call">Позвонить</string>
+    <string name="write_email">Написать</string>
+    <string name="open_maps">Карты</string>
+    <string name="edit">Редактировать</string>
+    <string name="delete">Удалить</string>
+    <string name="choose_photo">Выбрать фото</string>
+    <string name="error_email">Неверный формат email</string>
+    <string name="error_empty_name">Введите имя</string>
+    <string name="error_empty_phone">Введите телефон</string>
+    <string name="no_app">Нет подходящего приложения</string>
+    <string name="contact_saved">Контакт сохранён</string>
+    <string name="contact_deleted">Контакт удалён</string>
+    <string name="no_contacts">Контактов пока нет</string>
+</resources>
